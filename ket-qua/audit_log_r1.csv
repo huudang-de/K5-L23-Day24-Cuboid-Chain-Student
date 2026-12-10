@@ -1,10 +1,21 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-1,L1,s01f11,38990,Car,huudang-de,hungvu208,2,E1,nang,1,tac_gia,Day hop -1.63m lun duoi mat duong -1.03m (lech -0.60m); da nang z +0.60m
-1,L1,s01f54,39003,Car,huudang-de,hungvu208,2,E1,nhe,1,tac_gia,Day hop -1.49m lo lung tren mat duong -1.88m (lech +0.38m); da keo day xuong -1.87m (h=1.85m)
-1,L1,s02f00,39013,Car,huudang-de,hungvu208,2,E1,nang,1,tac_gia,Day hop -1.61m lun duoi mat duong -0.78m; da nang z +0.60m khop cum diem
-1,L1,s03f01,39026,Car,huudang-de,hungvu208,2,E3,nhe,1,tac_gia,Chieu rong w=2.42m cham nguong tren Car; da thu hep ve 2.10m
-1,L1,s01f11,38995,Car,huudang-de,hungnv0903,3,E1,nang,1,tac_gia,Day hop -1.71m lun duoi mat duong -0.90m (diem xe tu -1.28m); da nang z +0.60m
-1,L1,s05f20,39049,Car,huudang-de,hungnv0903,3,E1,nhe,1,tac_gia,Day hop -1.34m lo lung tren mat duong -1.79m (lech +0.45m); da ha z -0.45m
-1,L1,s05f20,39050,Cyclist,huudang-de,hungnv0903,3,E1,nhe,1,tac_gia,Day hop -1.87m lun duoi mat duong -1.42m (lech -0.45m); da nang z +0.45m
-1,L1,s05f20,39056,Truck,huudang-de,hungnv0903,3,E3,nhe,1,tac_gia,Chieu rong w=2.99m cham nguong tren Truck; da thu hep ve 2.65m
-1,L1,s01f54,39012,Car,huudang-de,hungnv0903,3,E3,nhe,0,khong_loi,Co nham R_SIZE (h=2.72m): xac minh tren camera la xe van cao; giu nguyen Car
+1,L1,s01f11,38990,Car,huudang-de,hungvu208,2,E1,nang,co,T,R1: Day hop -1.63m lun duoi mat duong -1.03m (lech -0.60m); da nang z +0.60m
+1,L1,s01f54,39003,Car,huudang-de,hungvu208,2,E1,nhe,co,T,R1: Day hop -1.49m lo lung tren mat duong -1.88m (lech +0.38m); da keo day xuong -1.87m (h=1.85m)
+1,L1,s02f00,39013,Car,huudang-de,hungvu208,2,E1,nang,co,T,R1: Day hop -1.61m lun duoi mat duong -0.78m; da nang z +0.60m khop cum diem
+1,L1,s03f01,39026,Car,huudang-de,hungvu208,2,E3,nhe,co,T,R3: Chieu rong w=2.42m cham nguong tren Car; da thu hep ve 2.10m
+1,L1,s01f11,38995,Car,huudang-de,hungnv0903,3,E1,nang,co,T,R1: Day hop -1.71m lun duoi mat duong -0.90m (diem xe tu -1.28m); da nang z +0.60m
+1,L1,s05f20,39049,Car,huudang-de,hungnv0903,3,E1,nhe,co,T,R1: Day hop -1.34m lo lung tren mat duong -1.79m (lech +0.45m); da ha z -0.45m
+1,L1,s05f20,39050,Cyclist,huudang-de,hungnv0903,3,E1,nhe,co,T,R1: Day hop -1.87m lun duoi mat duong -1.42m (lech -0.45m); da nang z +0.45m
+1,L1,s05f20,39056,Truck,huudang-de,hungnv0903,3,E3,nhe,co,T,R3: Chieu rong w=2.99m cham nguong tren Truck; da thu hep ve 2.65m
+1,L1,s01f54,39012,Car,huudang-de,hungnv0903,3,E3,nhe,khong,khong_loi,Co nham R_SIZE (h=2.72m): xac minh tren camera la xe van cao; giu nguyen Car
+1,L2,s01f41,17099,Car,hungvu208,hungnv0903,2,E4,chinh,co,PL,R4: Hop ma de len xe ego (tam cach goc 0.42m; day lech +0.40m tu pre-label); da xoa
+1,L2,s01f41,17103,Cyclist,hungvu208,hungnv0903,2,E3,chinh,co,T,R3: Chieu dai l=1.26m duoi dai chuan Cyclist (1.6-3.5m) va day lech +0.35m; da chinh lwh=(1.11;0.55;1.44) va z=-0.41m
+1,L2,s02f09,17119,Car,hungvu208,hungnv0903,2,E1,chinh,co,T,R1: Day hop -1.52m lo lung tren mat duong -1.83m (lech +0.32m); da ha day ve -1.75m (h=1.97m)
+1,L2,s02f09,17120,Car,hungvu208,hungnv0903,2,E4,chinh,co,PL,R4: Hop nhieu tu pre-label tai (3.34;-25.10) day lo lung +0.31m; da xoa
+1,L2,s02f09,17121,Cyclist,hungvu208,hungnv0903,2,E1,chinh,co,T,R1/R3: Day hop -1.46m lo lung tren mat duong -1.77m (lech +0.31m) va du chieu cao; da ha z=-0.73m va thu gon lwh=(1.49;0.65;1.24)
+1,L2,s05f00,17177,Car,hungvu208,hungnv0903,2,E1,chinh,co,T,R1/R3: Day hop -1.59m lech +0.53m so voi ground_z=-2.11m; da chinh lai kich thuoc lwh=(3.47;1.93;1.35) va z=-0.76m
+1,L2,s05f38,17210,Car,hungvu208,hungnv0903,2,E1,chinh,co,T,R1: Day hop -1.89m lun duoi mat duong -1.43m (lech -0.46m); da nang day +0.25m ve -1.64m
+1,L2,s02f09,17244,Bus,hungvu208,Tuan-Bach,3,E5,nang,co,T,R4: Bo sot xe Bus trong tam <=30m (cach 26.0m; 1265 diem LiDAR tai 13.23;22.39); da them moi hop Bus lwh=(11.14;2.84;3.33)
+1,L4,s05f48,6835,Car,Tuan-Bach,huudang-de,2,E3,chinh,co,T,R3: Chieu rong Car w=2.94m vuot dai chuan (1.7-2.1m); da thu hep ve 2.47m
+1,L4,s04f51,6836,Cyclist,Tuan-Bach,hungvu208,3,E5,nang,co,T,R4: Bo sot Cyclist trong tam <=30m (cach 26.5m; 80 diem LiDAR); da them moi hop lwh=(2.80;1.00;1.80)
+1,L4,s04f51,6837,Car,Tuan-Bach,hungvu208,3,E5,chinh,co,T,R4: Bo sot Car tai khoang cach 31.8m (116 diem LiDAR); da them moi hop lwh=(4.55;1.85;1.55)
