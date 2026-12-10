@@ -1,6 +1,6 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
 L1,s02f00,F01,da_quet,,,,,,Compared seven camera overlays with frozen labels; no missing target verified in this pass.,Tuan-Bach,,8 in-scope boxes in the snapshot.
-L2,s01f22,F02,da_xac_minh,Car,26.17,E5,nang,R4,cam03 shows a white SUV ahead; 135 projected returns at 24-27 m; nearest saved cuboid centre is 15.8 m from the cluster.,Tuan-Bach,,Assign to L2 author. The severe E5 threshold is 30 m.
-L2,s01f22,F03,cho_phan_xu,Cyclist,28.33,E5,,R4,cam03 shows occupied scooters; projected returns cluster at about 26-29 m and no box is nearby. Separate the overlapping riders before recording the final count.,Tuan-Bach,,Assign to L2 author for adjudication.
-L3,s03f33,F04,da_xac_minh,Pedestrian,11.34,E5,nang,R4,cam08 shows a standing person by the curb; 176 projected returns in the image and local 3D region; nearest saved cuboid centre is 9.8 m away.,Tuan-Bach,,Assign to L3 author. The severe E5 threshold is 30 m.
+L2,s01f22,F02,da_quet,Car,28.31,,,R4,Resolved: restored SUV 17056 using the original prediction and verified its cam03 projection and 140 in-box LiDAR returns.,Tuan-Bach,,Fixed in 5794437. Fitted centre range is 28.3 m.
+L2,s01f22,F03,da_quet,Cyclist,,,,R4,Resolved: added Cyclist 17245 and 17246. cam03 shows two occupied scooters; separate depth clusters give 59 and 93 in-box returns.,Tuan-Bach,,Fixed in 5794437. Approximate centre ranges are 28.5 and 27.1 m.
+L3,s03f33,F04,da_quet,Pedestrian,11.34,,,R4,Rerun: Pedestrian 3755 aligns with the cam08 pedestrian and contains 183 LiDAR returns. The original E5 omission is resolved.,Tuan-Bach,,Fixed in f344cb2. L3 has 4 in-scope boxes in this frame.
 L4,s05f48,F05,da_quet,,,,,,Compared seven camera overlays with frozen labels; no missing target verified in this pass.,Tuan-Bach,,"The forward dark car projects to roughly 75 m, outside the 50 m scope."

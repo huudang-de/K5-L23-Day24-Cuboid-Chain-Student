@@ -1,21 +1,23 @@
-# QC5 decision for DTH ? Rework
+# DTH QC5 after rework
 
-QC lead Tuan-Bach. Review prepared on 2026-12-10 (Vietnam time) for team sign-off.
+**Hold.** Prepared for team sign-off on 2026-12-10 (Vietnam time).
 
-The frozen lot is commit `49a5220b15c4fac131705e96ce25433dd00bdbd6`, with the four `r2_L*_K2.csv` snapshots, `schedule_r2.csv`, and `guideline_v1.md`. The lot covers 24 frames and has 206 eligible cuboids within 50 m. The logs use those frozen files and the matching Data-VF camera images and LiDAR.
+Frozen commit `5794437d621fee6bffabddd223a632687228c198`. The lot covers 24 frames with 210 eligible cuboids within 50 m. It uses the four Round 2 K2 snapshots, `schedule_r2.csv`, and `guideline_v1.md`.
 
-## Finding that determines the decision
+## Rework verified
 
-Severe E5 omissions were verified on **2 of 4 scanned frames**. The L2 SUV on `s01f22` is about 26.2 m away. The L3 pedestrian on `s03f33` is about 11.3 m away. Both are within 30 m. Rework takes precedence over the sampling shortfall once an in-scope severe E5 is verified. The possible scooter omissions on `s01f22` are pending adjudication and were excluded from the two confirmed findings.
+| Finding | Result |
+| --- | --- |
+| L2 `s01f22`, white SUV | Restored Car `17056` from the original prediction. Its camera projection and 140 LiDAR returns support the box. |
+| L2 `s01f22`, two occupied scooters | Added Cyclist `17245` and `17246`. Camera and distinct LiDAR depth clusters support the two boxes, with 59 and 93 returns inside. |
+| L3 `s03f33`, pedestrian | Pedestrian `3755` remains present and aligned in cam08, with 183 in-box returns. |
 
-## Sample and coverage
+The L2 additions were made to the CSV because the author's CVAT task was unavailable locally. The two scooter IDs are snapshot IDs. The L2 author should apply the corrections in CVAT and reconcile the generated IDs before any future export replaces this file.
 
-- Random seed `DAY24-DTH-L2B-QC5-49a5220`. Selected 60 unique boxes, 15 each from L1, L2, L3 and L4. A heavy vehicle and at least one box in the 30-50 m band per part were selected first. The rest were drawn without replacement within each part.
-- The sample includes 14 boxes in the 30-50 m band and 2 Truck or Bus boxes.
-- The preliminary camera and LiDAR screen found no confirmed major or severe defects among the sampled boxes. It retained 21 pending cuboid cases. A final major-defect rate is unavailable while these cases are open.
-- The Coach-designated hard-frame list was unavailable. The minimum of six sample boxes from those frames remains unverified.
-- The frame scan used the smallest in-scope frame count in each part, with ties resolved by frame ID. Scanned `s02f00`, `s01f22`, `s03f33`, and `s05f48`.
+## Decision basis
 
-## Rework and recheck
+No remaining E5 omissions were confirmed in the four rescanned frames `s02f00`, `s01f22`, `s03f33`, and `s05f48`. The team QC script flagged no new boxes for the three L2 additions.
 
-L2 and L3 should correct the confirmed omissions in CVAT. Review the overlapping scooters, obtain the Coach's hard-frame list, and adjudicate the pending cuboids. Then freeze the corrected set and rerun QC5. Keep this first set of logs with the frozen commit for traceability.
+Rechecked the same 60 randomly selected boxes across L1-L4 (15 each) using seed `DAY24-DTH-L2B-QC5-49a5220`. All sampled measurements matched the prior pass. The sample includes 14 boxes in the 30 to 50 m band and at least one Truck or Bus. Hold because the Coach-designated hard-frame quota is unverified and 21 sampled cuboids still need adjudication. A final major-defect rate is unavailable while those cases remain open.
+
+Obtain the Coach's hard-frame list, check at least six boxes from those frames, and adjudicate the pending sample cases before signing a release decision. The initial Rework remains available at commit `b6c6fc4`.
