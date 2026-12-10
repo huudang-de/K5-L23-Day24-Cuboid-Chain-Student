@@ -1,9 +1,28 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
-2,L1,s01f54,39004,Cyclist,huudang-de,hungnv0903,2,E1,nhe,1,tac_gia,Day hop -1.56m lun duoi mat duong -1.26m (lech -0.30m); da nang z +0.30m khop nen,1
-2,L1,s01f11,38991,Pedestrian,huudang-de,hungnv0903,2,E1,nhe,0,khong_loi,Co nham R_DAY: nguoi dung tren via he cao hon mat duong 0.27m (z_pts tu -1.47m); giu nguyen,1
-2,L1,s04f49,39037,Cyclist,huudang-de,hungnv0903,2,E1,nhe,0,khong_loi,Co nham R_DAY: di tren le duong cao hon mat duong 0.29m (z_pts tu -1.62m); giu nguyen,1
-2,L1,s04f49,39042,Car,huudang-de,hungvu208,3,E1,nhe,0,khong_loi,Co nham R_DAY: xe sat le duong (z_pts tu -1.48m); giu nguyen,1
-2,L1,s01f54,39012,Car,huudang-de,hungvu208,3,E3,nhe,0,khong_loi,Co nham R_SIZE & R_CLASS_BOUNDARY (h=2.72m): xe van cao hop le theo CR-02 (h<=2.75m); giu nguyen,1
-2,L1,s01f54,39001,Car,huudang-de,hungvu208,3,E2,nhe,0,khong_loi,Co nham R_YAW_PCA: xe tam xa 28.8m chi quet canh duoi (29 diem); huong dau dung camera; giu nguyen,1
-2,L1,s01f54,39003,Car,huudang-de,hungvu208,3,E2,nhe,0,khong_loi,Co nham R_YAW_PCA: xe tam xa 36.4m chi quet canh duoi (25 diem); huong dau dung camera; giu nguyen,1
-2,L1,s05f20,39056,Truck,huudang-de,hungvu208,3,E2,nhe,0,khong_loi,Co nham R_YAW_PCA: xe tam xa 41.7m it diem (39 diem); huong dau dung camera; giu nguyen,1
+2,L1,s01f54,39004,Cyclist,huudang-de,hungnv0903,2,E1,nhe,co,T,R1: Day hop -1.56m lun duoi mat duong -1.26m (lech -0.30m); da nang z +0.30m khop nen,co
+2,L1,s01f11,38991,Pedestrian,huudang-de,hungnv0903,2,E1,nhe,khong,khong_loi,Co nham R_DAY: nguoi dung tren via he cao hon mat duong 0.27m (z_pts tu -1.47m); giu nguyen,co
+2,L1,s04f49,39037,Cyclist,huudang-de,hungnv0903,2,E1,nhe,khong,khong_loi,Co nham R_DAY: di tren le duong cao hon mat duong 0.29m (z_pts tu -1.62m); giu nguyen,co
+2,L1,s04f49,39042,Car,huudang-de,hungvu208,3,E1,nhe,khong,khong_loi,Co nham R_DAY: xe sat le duong (z_pts tu -1.48m); giu nguyen,co
+2,L1,s01f54,39012,Car,huudang-de,hungvu208,3,E3,nhe,khong,khong_loi,Co nham R_SIZE & R_CLASS_BOUNDARY (h=2.72m): xe van cao hop le theo CR-02 (h<=2.75m); giu nguyen,co
+2,L1,s01f54,39001,Car,huudang-de,hungvu208,3,E2,nhe,khong,khong_loi,Co nham R_YAW_PCA: xe tam xa 28.8m chi quet canh duoi (29 diem); huong dau dung camera; giu nguyen,co
+2,L1,s01f54,39003,Car,huudang-de,hungvu208,3,E2,nhe,khong,khong_loi,Co nham R_YAW_PCA: xe tam xa 36.4m chi quet canh duoi (25 diem); huong dau dung camera; giu nguyen,co
+2,L1,s05f20,39056,Truck,huudang-de,hungvu208,3,E2,nhe,khong,khong_loi,Co nham R_YAW_PCA: xe tam xa 41.7m it diem (39 diem); huong dau dung camera; giu nguyen,co
+2,L2,s05f00,17172,Car,hungvu208,Tuan-Bach,2,E3,nhe,co,T,R3: Chieu cao hop Car h=1.65m hoi du phan noc; da ha h ve 1.55m (giu day -1.85m khop ground_z=-1.87m),khong
+2,L2,s01f41,17103,Cyclist,hungvu208,Tuan-Bach,2,E1,nhe,khong,khong_loi,Co nham R_DAY: Cyclist tam xa 24.5m bi che phan banh duoi nen day hop khop cum diem hien co; giu nguyen,co
+2,L2,s01f41,17103,Cyclist,hungvu208,Tuan-Bach,2,E3,nhe,khong,khong_loi,Co nham R_SIZE: Cyclist bi che mot phan than xe (l=1.23m; 50 diem); da tang tu 1.11m o T; giu nguyen,co
+2,L2,s02f09,17134,Car,hungvu208,Tuan-Bach,2,E1,nhe,khong,khong_loi,Co nham R_DAY: xe tam xa 39.2m (78 diem) tren mat duong doc; day hop khop cum diem; giu nguyen,co
+2,L2,s05f00,17172,Car,hungvu208,hungnv0903,3,E3,nhe,co,K1,R3: Sau luot K1 chieu dai l=3.68m hoi ngan so voi cum diem; da noi nhe l ve 3.74m,khong
+2,L2,s02f13,17145,Car,hungvu208,hungnv0903,3,E1,nhe,khong,khong_loi,Co nham R_DAY: xe sat le duong lech nhe +0.25m so voi ground_z=-1.86m; day khop banh xe; giu nguyen,co
+2,L2,s05f00,17173,Car,hungvu208,hungnv0903,3,E1,nhe,khong,khong_loi,Co nham R_DAY: xe do sat via he lech +0.26m so voi ground_z=-1.83m; cum diem khop than xe; giu nguyen,co
+2,L2,s05f00,17177,Car,hungvu208,hungnv0903,3,E1,nhe,khong,khong_loi,Co nham R_DAY: ground_z=-2.11m bi keo xuong boi lan doi dien thap hon; day hop khop cum diem xe; giu nguyen,co
+2,L4,s01f37,6619,Cyclist,Tuan-Bach,hungvu208,2,E6,nhe,co,T,R5: Cyclist bi che khuat mot phan nhung occluded dang de 0; da bat occluded=1,khong
+2,L4,s01f37,6619,Cyclist,Tuan-Bach,hungvu208,2,E3,nhe,khong,khong_loi,Co nham R_SIZE: Cyclist bi che khuat (occluded=1) nen chieu dai nhin thay l=1.33m; giu nguyen,co
+2,L4,s02f46,6831,Pedestrian,Tuan-Bach,hungvu208,2,E3,chinh,co,T,R3: Chieu dai Pedestrian l=0.20m duoi nguong toi thieu 0.30m (bi R_SIZE co); da noi l len 0.30m xoa co R_SIZE,co
+2,L4,s02f46,6831,Pedestrian,Tuan-Bach,hungvu208,2,E1,nhe,khong,khong_loi,Co nham R_DAY: nguoi dung tren via he cao hon mat duong (bot=-1.06m vs ground_z=-1.47m); giu nguyen,co
+2,L4,s01f37,6840,Car,Tuan-Bach,huudang-de,3,E5,chinh,co,T,R4: Bo sot xe Car o khoang cach 37.6m (92 diem LiDAR); da them moi hop lwh=(4.17;1.91;1.50),khong
+2,L4,s01f37,6630,Cyclist,Tuan-Bach,huudang-de,3,E1,nhe,khong,khong_loi,Co nham R_DAY: Cyclist di tren le duong cao hon mat duong; day hop khop cum diem; giu nguyen,co
+2,L4,s02f46,6656,Car,Tuan-Bach,huudang-de,3,E1,nhe,khong,khong_loi,Co nham R_DAY: xe sat le duong nghieng; day hop khop cum diem than xe; giu nguyen,co
+2,L4,s02f46,6657,Car,Tuan-Bach,huudang-de,3,E1,nhe,khong,khong_loi,Co nham R_DAY: xe sat le duong nghieng; day hop khop cum diem than xe; giu nguyen,co
+2,L4,s02f46,6839,Car,Tuan-Bach,huudang-de,3,E1,nhe,khong,khong_loi,Co nham R_DAY: xe tam xa 38.2m (80 diem) mat duong nghieng; giu nguyen,co
+2,L4,s03f40,6833,Cyclist,Tuan-Bach,huudang-de,3,E3,nhe,khong,khong_loi,Co nham R_SIZE: Cyclist goc cheo bi che phan duoi (l=1.01m; w=1.00m); xac minh camera dung; giu nguyen,co
+2,L4,s05f48,6835,Car,Tuan-Bach,huudang-de,3,E3,nhe,khong,khong_loi,Co nham R_SIZE: xe van/SUV lon (w=2.47m; h=2.43m) hop le theo CR-02 (h<=2.75m); giu nguyen,co
