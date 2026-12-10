@@ -1,0 +1,9 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f54,39004,Cyclist,huudang-de,hungnv0903,2,E1,nhe,1,tac_gia,Day hop -1.56m lun duoi mat duong -1.26m (lech -0.30m); da nang z +0.30m khop nen,1
+2,L1,s01f11,38991,Pedestrian,huudang-de,hungnv0903,2,E1,nhe,0,khong_loi,Co nham R_DAY: nguoi dung tren via he cao hon mat duong 0.27m (z_pts tu -1.47m); giu nguyen,1
+2,L1,s04f49,39037,Cyclist,huudang-de,hungnv0903,2,E1,nhe,0,khong_loi,Co nham R_DAY: di tren le duong cao hon mat duong 0.29m (z_pts tu -1.62m); giu nguyen,1
+2,L1,s04f49,39042,Car,huudang-de,hungvu208,3,E1,nhe,0,khong_loi,Co nham R_DAY: xe sat le duong (z_pts tu -1.48m); giu nguyen,1
+2,L1,s01f54,39012,Car,huudang-de,hungvu208,3,E3,nhe,0,khong_loi,Co nham R_SIZE & R_CLASS_BOUNDARY (h=2.72m): xe van cao hop le theo CR-02 (h<=2.75m); giu nguyen,1
+2,L1,s01f54,39001,Car,huudang-de,hungvu208,3,E2,nhe,0,khong_loi,Co nham R_YAW_PCA: xe tam xa 28.8m chi quet canh duoi (29 diem); huong dau dung camera; giu nguyen,1
+2,L1,s01f54,39003,Car,huudang-de,hungvu208,3,E2,nhe,0,khong_loi,Co nham R_YAW_PCA: xe tam xa 36.4m chi quet canh duoi (25 diem); huong dau dung camera; giu nguyen,1
+2,L1,s05f20,39056,Truck,huudang-de,hungvu208,3,E2,nhe,0,khong_loi,Co nham R_YAW_PCA: xe tam xa 41.7m it diem (39 diem); huong dau dung camera; giu nguyen,1
