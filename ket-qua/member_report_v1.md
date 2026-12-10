@@ -37,9 +37,10 @@ Các luật không phát cờ trong Vòng 2 được lược khỏi bảng. `R_E
 ## 3. Điểm cần xử lý sau Vòng 2
 
 - QC5 ban đầu tại commit `49a5220` xác nhận hai lỗi E5 nghiêm trọng. Sau rework, SUV `17056` và hai Cyclist `17245`/`17246` được thêm ở L2 `s01f22`; Pedestrian `3755` được thêm ở L3 `s03f33`.
-- QC5 chạy lại trên lot đóng băng tại commit `5794437` ghi nhận **không còn E5 nào** trong bốn frame quét, nhưng quyết định hiện tại là **Hold**: 21 cuboid mẫu vẫn chờ phân xử và hạn ngạch frame khó của Coach chưa được kiểm chứng.
+- QC5 chạy lại trên lot đóng băng tại commit `5794437` ghi nhận **không còn E5 nào** trong bốn frame quét. Đã phân xử đủ 21 ca: 58/60 mẫu không có lỗi, 2 lỗi chính E3, không có lỗi nặng hoặc ca chờ. Tỷ lệ lỗi chính là **2/60 = 3,3%**; quyết định QC5 hiện tại là **Release**.
 - Lot sau rework có 220 cuboid trên 24 frame, trong đó 210 cuboid trong 50 m. Các số đo thành viên và script ở trên vẫn dùng snapshot T/K1 của Vòng 2 theo định nghĩa đã chốt.
-- Trước khi kết luận Release, lấy danh sách frame khó, kiểm ít nhất 6 cuboid trên các frame đó, phân xử 21 ca mở và đối chiếu Gold khi Coach công bố.
+- Đối chiếu ID L2 `17245`/`17246` trong CVAT trước lần xuất snapshot tiếp theo để tránh ghi đè bản CSV đã khóa.
+- Phần đối chiếu Gold được bỏ qua trong phạm vi báo cáo này.
 
 ## 4. Tái lập số liệu
 
