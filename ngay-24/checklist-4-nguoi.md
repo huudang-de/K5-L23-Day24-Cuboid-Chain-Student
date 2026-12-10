@@ -78,7 +78,7 @@
 
 - [ ] **`hungvu208`:** Tạo lịch vòng 2 (giữ T và frame, đổi chỗ K1/K2):
   ```sh
-  python scripts/session.py local/frames.txt huudang-de hungvu208 hungnv0903 Tuan-Bachuv --round 2 --out ket-qua/schedule_r2.csv
+  python scripts/session.py local/frames.txt huudang-de hungvu208 hungnv0903 Tuan-Bach --round 2 --out ket-qua/schedule_r2.csv
   ```
 
 | Phần việc | Tác giả (T) | K1 vòng 2 | K2 vòng 2 | Snapshot cần có |
@@ -110,7 +110,7 @@
 ## 6. Chặng T9 · Trình bày, Exit Ticket & Nộp bài (17:35–18:00)
 
 - [ ] **`Tuan-Bach` & cả nhóm:** Hoàn thiện `ket-qua/present.pdf` đủ **5 slide** (chỉ dùng bảng, biểu đồ, sơ đồ; **không** chèn ảnh camera, ảnh CVAT, ảnh BEV; mọi kết luận phải có số).
-- [ ] **Từng thành viên (`huudang-de`, `hungvu208`, `hungnv0903`, `Tuan-Bachuv`):** Mở `docs/lab-day24.html#exit` làm bài **Exit ticket** cá nhân (3 câu).
+- [ ] **Từng thành viên (`huudang-de`, `hungvu208`, `hungnv0903`, `Tuan-Bach`):** Mở `docs/lab-day24.html#exit` làm bài **Exit ticket** cá nhân (3 câu).
 - [ ] **`hungvu208`:** Soát toàn bộ hồ sơ nộp:
   ```sh
   python -m labkit --checkpoint submit
