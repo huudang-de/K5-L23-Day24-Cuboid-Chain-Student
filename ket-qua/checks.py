@@ -134,8 +134,11 @@ def rule_day(box, ctx):
 
 
 def rule_size(box, ctx):
-    """R3 (E3): Kích thước l, w, h vượt ngoài dải Bảng 4.3 ± 15%."""
+    """R3 (E3, CR-02): Kích thước l, w, h vượt ngoài dải Bảng 4.3 ± 15% (Car van cao cho phép h ≤ 2,75 m)."""
     bounds = ctx.size_range(box["cls"])
+    if box["cls"] == "Car":
+        (l_lo, l_hi), (w_lo, w_hi), (h_lo, h_hi) = bounds
+        bounds = ((l_lo, l_hi), (w_lo, w_hi), (h_lo, max(h_hi, 2.75)))
     return (
         ["E3"]
         if any(not low <= box[axis] <= high for axis, (low, high) in zip(("l", "w", "h"), bounds))
@@ -164,29 +167,36 @@ def rule_overlap(box, ctx):
 
 
 def rule_yaw_pca(box, ctx):
-    """R2 (E2): Trục dài hộp lệch quá 30° so với trục chính cụm điểm LiDAR (PCA 2D)."""
+    """R2 (E2, CR-03): Trục dài hộp lệch quá 30° so với cụm điểm khi đã phủ đủ dọc thân xe (giảm cờ nhầm cạnh đuôi)."""
     if box["cls"] == "Pedestrian" or box["l"] / max(box["w"], 1e-3) < 1.5:
         return []
     pts = ctx.points_in_box(box)[:, :2]
-    if len(pts) < 15:
+    if len(pts) < 20:
         return []
     centered = pts - pts.mean(axis=0)
+    # Chỉ kiểm tra hướng khi cụm điểm trải đủ cả hai nửa theo trục dài của hộp (tránh cụm chỉ có cản sau).
+    c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
+    dx, dy = pts[:, 0] - box["x"], pts[:, 1] - box["y"]
+    u_proj = c * dx + s * dy
+    v_proj = -s * dx + c * dy
+    if (float(np.percentile(u_proj, 90) - np.percentile(u_proj, 10)) < 0.45 * box["l"]
+            or float(np.percentile(v_proj, 90) - np.percentile(v_proj, 10)) < 0.45 * box["w"]):
+        return []
     cov = np.cov(centered, rowvar=False)
     eigvals, eigvecs = np.linalg.eigh(cov)
-    if eigvals[1] < 0.1 or eigvals[1] / max(eigvals[0], 1e-6) < 2.5:
+    if eigvals[1] < 0.35 or eigvals[1] / max(eigvals[0], 1e-6) < 3.0:
         return []
     major = eigvecs[:, 1]
     pca_angle = math.atan2(major[1], major[0])
-    # So góc không phân biệt đầu/đuôi (modulo pi), phát hiện hộp đặt chéo/vuông góc thân xe.
     diff = abs((box["yaw"] - pca_angle) % math.pi)
     diff = min(diff, math.pi - diff)
     return ["E2"] if diff > math.radians(30) else []
 
 
 def rule_class_boundary(box, ctx):
-    """R5 (E6): Kích thước mâu thuẫn ranh giới lớp (Car/Truck, Cyclist/Pedestrian, Truck/Bus)."""
+    """R5 (E6, CR-02): Kích thước mâu thuẫn ranh giới lớp (loại trừ Car van cao h ≤ 2,75 m)."""
     cls, l, w, h = box["cls"], box["l"], box["w"], box["h"]
-    if cls == "Car" and (l > 5.8 or h > 2.4):
+    if cls == "Car" and (l > 5.8 or h > 2.75):
         return ["E6"]
     if cls == "Cyclist" and l < 1.15 and w < 0.85:
         return ["E6"]
