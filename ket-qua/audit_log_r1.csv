@@ -1,0 +1,10 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f11,38990,Car,huudang-de,hungvu208,2,E1,nang,1,tac_gia,Day hop -1.63m lun duoi mat duong -1.03m (lech -0.60m); da nang z +0.60m
+1,L1,s01f54,39003,Car,huudang-de,hungvu208,2,E1,nhe,1,tac_gia,Day hop -1.49m lo lung tren mat duong -1.88m (lech +0.38m); da keo day xuong -1.87m (h=1.85m)
+1,L1,s02f00,39013,Car,huudang-de,hungvu208,2,E1,nang,1,tac_gia,Day hop -1.61m lun duoi mat duong -0.78m; da nang z +0.60m khop cum diem
+1,L1,s03f01,39026,Car,huudang-de,hungvu208,2,E3,nhe,1,tac_gia,Chieu rong w=2.42m cham nguong tren Car; da thu hep ve 2.10m
+1,L1,s01f11,38995,Car,huudang-de,hungnv0903,3,E1,nang,1,tac_gia,Day hop -1.71m lun duoi mat duong -0.90m (diem xe tu -1.28m); da nang z +0.60m
+1,L1,s05f20,39049,Car,huudang-de,hungnv0903,3,E1,nhe,1,tac_gia,Day hop -1.34m lo lung tren mat duong -1.79m (lech +0.45m); da ha z -0.45m
+1,L1,s05f20,39050,Cyclist,huudang-de,hungnv0903,3,E1,nhe,1,tac_gia,Day hop -1.87m lun duoi mat duong -1.42m (lech -0.45m); da nang z +0.45m
+1,L1,s05f20,39056,Truck,huudang-de,hungnv0903,3,E3,nhe,1,tac_gia,Chieu rong w=2.99m cham nguong tren Truck; da thu hep ve 2.65m
+1,L1,s01f54,39012,Car,huudang-de,hungnv0903,3,E3,nhe,0,khong_loi,Co nham R_SIZE (h=2.72m): xac minh tren camera la xe van cao, giu nguyen Car
