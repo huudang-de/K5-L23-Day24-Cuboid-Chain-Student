@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s02f00,F01,da_quet,,,,,,Compared seven camera overlays with frozen labels; no missing target verified in this pass.,Tuan-Bach,,8 in-scope boxes in the snapshot.
+L2,s01f22,F02,da_xac_minh,Car,26.17,E5,nang,R4,cam03 shows a white SUV ahead; 135 projected returns at 24-27 m; nearest saved cuboid centre is 15.8 m from the cluster.,Tuan-Bach,,Assign to L2 author. The severe E5 threshold is 30 m.
+L2,s01f22,F03,cho_phan_xu,Cyclist,28.33,E5,,R4,cam03 shows occupied scooters; projected returns cluster at about 26-29 m and no box is nearby. Separate the overlapping riders before recording the final count.,Tuan-Bach,,Assign to L2 author for adjudication.
+L3,s03f33,F04,da_xac_minh,Pedestrian,11.34,E5,nang,R4,cam08 shows a standing person by the curb; 176 projected returns in the image and local 3D region; nearest saved cuboid centre is 9.8 m away.,Tuan-Bach,,Assign to L3 author. The severe E5 threshold is 30 m.
+L4,s05f48,F05,da_quet,,,,,,Compared seven camera overlays with frozen labels; no missing target verified in this pass.,Tuan-Bach,,"The forward dark car projects to roughly 75 m, outside the 50 m scope."

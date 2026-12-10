@@ -1,0 +1,61 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC001,L1,s01f54,39001,Car,28.83,cho_phan_xu,,,,no,cam03 overlay; 29 returns; box bottom -1.63 m; too few near-box ground returns
+QC002,L1,s01f54,39007,Car,16.18,dung,,,,no,cam03 overlay; 403 returns; box bottom -1.75 m; nearby ground estimate -1.82 m
+QC003,L1,s01f54,39009,Car,6.68,dung,,,,no,cam09 overlay; 1436 returns; box bottom -1.60 m; nearby ground estimate -1.76 m
+QC004,L1,s01f54,39012,Car,34.28,cho_phan_xu,,,,no,cam03 overlay; 147 returns; box bottom -1.93 m; too few near-box ground returns
+QC005,L1,s02f00,39015,Car,15.11,dung,,,,no,cam03 overlay; 474 returns; box bottom -1.74 m; nearby ground estimate -1.90 m
+QC006,L1,s02f00,39018,Car,44.70,cho_phan_xu,,,,no,cam03 overlay; 24 returns; box bottom -2.05 m; too few near-box ground returns
+QC007,L1,s03f01,39023,Car,16.43,dung,,,,no,cam03 overlay; 468 returns; box bottom -1.81 m; nearby ground estimate -1.84 m
+QC008,L1,s03f01,39027,Truck,22.67,dung,,,,no,cam03 overlay; 179 returns; box bottom -1.75 m; nearby ground estimate -1.92 m
+QC009,L1,s03f01,39033,Car,8.38,dung,,,,no,cam03 overlay; 1200 returns; box bottom -1.73 m; nearby ground estimate -1.78 m
+QC010,L1,s03f01,39035,Car,7.08,dung,,,,no,cam09 overlay; 1388 returns; box bottom -1.65 m; nearby ground estimate -1.74 m
+QC011,L1,s04f49,39039,Car,7.92,dung,,,,no,cam01 overlay; 2700 returns; box bottom -1.56 m; nearby ground estimate -1.69 m
+QC012,L1,s04f49,39043,Car,33.07,dung,,,,no,cam09 overlay; 128 returns; box bottom -1.52 m; nearby ground estimate -1.63 m
+QC013,L1,s05f20,39051,Car,33.97,cho_phan_xu,,,,no,cam03 overlay; 53 returns; box bottom -1.81 m; too few near-box ground returns
+QC014,L1,s05f20,39053,Car,27.75,dung,,,,no,cam09 overlay; 167 returns; box bottom -1.54 m; nearby ground estimate -1.63 m
+QC015,L1,s05f20,39055,Car,14.90,dung,,,,no,cam03 overlay; 451 returns; box bottom -1.81 m; nearby ground estimate -1.81 m
+QC016,L2,s01f22,17051,Car,14.83,dung,,,,no,cam03 overlay; 947 returns; box bottom -1.54 m; nearby ground estimate -1.69 m
+QC017,L2,s01f41,17076,Car,22.64,dung,,,,no,cam03 overlay; 402 returns; box bottom -1.93 m; nearby ground estimate -1.86 m
+QC018,L2,s01f41,17078,Car,11.53,dung,,,,no,cam09 overlay; 1105 returns; box bottom -1.73 m; nearby ground estimate -1.80 m
+QC019,L2,s01f41,17079,Car,19.59,dung,,,,no,cam03 overlay; 325 returns; box bottom -1.80 m; nearby ground estimate -1.79 m
+QC020,L2,s01f41,17088,Cyclist,14.81,dung,,,,no,cam01 overlay; 233 returns; box bottom -1.29 m; nearby ground estimate -1.33 m
+QC021,L2,s01f41,17103,Cyclist,24.70,cho_phan_xu,,,,no,"cam03 overlay; 50 returns; box bottom -1.20 m; too few near-box ground returns, size flag; confirm extent in CVAT"
+QC022,L2,s01f41,17239,Cyclist,11.30,dung,,,,no,cam07 overlay; 406 returns; box bottom -1.17 m; nearby ground estimate -1.25 m
+QC023,L2,s02f09,17114,Car,10.83,dung,,,,no,cam03 overlay; 796 returns; box bottom -1.69 m; nearby ground estimate -1.79 m
+QC024,L2,s02f09,17122,Car,29.81,cho_phan_xu,,,,no,cam08 overlay; 109 returns; box bottom -1.72 m; too few near-box ground returns
+QC025,L2,s05f00,17173,Car,14.67,cho_phan_xu,,,,no,cam03 overlay; 785 returns; box bottom -1.57 m; nearby ground estimate -1.80 m; near-ground delta +0.23 m
+QC026,L2,s05f00,17175,Car,5.28,cho_phan_xu,,,,no,cam07 overlay; 4344 returns; box bottom -1.50 m; nearby ground estimate -1.73 m; near-ground delta +0.23 m
+QC027,L2,s05f38,17207,Car,17.81,dung,,,,no,cam03 overlay; 538 returns; box bottom -1.48 m; nearby ground estimate -1.57 m
+QC028,L2,s05f38,17208,Car,25.29,cho_phan_xu,,,,no,cam09 overlay; 142 returns; box bottom -1.94 m; too few near-box ground returns
+QC029,L2,s05f38,17210,Car,13.75,cho_phan_xu,,,,no,cam06 overlay; 792 returns; box bottom -1.64 m; too few near-box ground returns
+QC030,L2,s05f38,17243,Bus,42.82,dung,,,,no,cam03 overlay; 268 returns; box bottom -1.64 m; nearby ground estimate -1.60 m
+QC031,L3,s01f36,3659,Car,9.71,dung,,,,no,cam09 overlay; 1066 returns; box bottom -1.83 m; nearby ground estimate -1.78 m
+QC032,L3,s01f36,3661,Car,45.39,cho_phan_xu,,,,no,cam09 overlay; 54 returns; box bottom -1.97 m; too few near-box ground returns
+QC033,L3,s01f36,3662,Car,22.53,dung,,,,no,cam09 overlay; 47 returns; box bottom -1.77 m; nearby ground estimate -1.79 m
+QC034,L3,s01f36,3663,Car,43.68,cho_phan_xu,,,,no,cam03 overlay; 64 returns; box bottom -1.60 m; too few near-box ground returns
+QC035,L3,s02f02,3674,Car,29.51,cho_phan_xu,,,,no,cam03 overlay; 116 returns; box bottom -1.88 m; too few near-box ground returns
+QC036,L3,s02f02,3676,Car,36.37,cho_phan_xu,,,,no,cam03 overlay; 43 returns; box bottom -2.29 m; too few near-box ground returns
+QC037,L3,s02f02,3683,Car,46.59,cho_phan_xu,,,,no,cam03 overlay; 48 returns; box bottom -2.03 m; too few near-box ground returns
+QC038,L3,s02f18,3689,Car,35.25,cho_phan_xu,,,,no,cam03 overlay; 139 returns; box bottom -2.27 m; too few near-box ground returns
+QC039,L3,s02f18,3691,Car,4.39,dung,,,,no,cam06 overlay; 4293 returns; box bottom -1.82 m; nearby ground estimate -1.82 m
+QC040,L3,s02f18,3692,Car,23.29,dung,,,,no,cam03 overlay; 277 returns; box bottom -1.92 m; nearby ground estimate -1.95 m
+QC041,L3,s02f18,3695,Car,49.21,cho_phan_xu,,,,no,cam03 overlay; 38 returns; box bottom -2.44 m; too few near-box ground returns
+QC042,L3,s03f24,3742,Pedestrian,34.22,dung,,,,no,cam09 overlay; 39 returns; box bottom -1.42 m; nearby ground estimate -1.44 m
+QC043,L3,s03f33,3715,Car,4.73,cho_phan_xu,,,,no,cam08 overlay; 3750 returns; box bottom -1.54 m; nearby ground estimate -1.75 m; near-ground delta +0.20 m
+QC044,L3,s03f35,3726,Car,8.28,dung,,,,no,cam09 overlay; 2002 returns; box bottom -1.71 m; nearby ground estimate -1.70 m
+QC045,L3,s03f35,3753,Cyclist,6.89,dung,,,,no,cam08 overlay; 705 returns; box bottom -1.69 m; nearby ground estimate -1.71 m
+QC046,L4,s01f37,6618,Car,21.25,dung,,,,no,cam09 overlay; 150 returns; box bottom -1.66 m; nearby ground estimate -1.81 m
+QC047,L4,s01f37,6621,Cyclist,12.21,dung,,,,no,cam08 overlay; 406 returns; box bottom -1.26 m; nearby ground estimate -1.26 m
+QC048,L4,s01f37,6627,Cyclist,27.59,cho_phan_xu,,,,no,cam03 overlay; 49 returns; box bottom -0.99 m; too few near-box ground returns
+QC049,L4,s01f37,6840,Car,37.57,dung,,,,no,cam03 overlay; 92 returns; box bottom -1.68 m; nearby ground estimate -1.69 m
+QC050,L4,s02f46,6656,Car,19.37,dung,,,,no,cam09 overlay; 474 returns; box bottom -2.08 m; nearby ground estimate -2.13 m
+QC051,L4,s02f46,6657,Car,11.29,dung,,,,no,cam03 overlay; 921 returns; box bottom -1.91 m; nearby ground estimate -2.02 m
+QC052,L4,s02f46,6660,Car,20.94,dung,,,,no,cam09 overlay; 289 returns; box bottom -1.80 m; nearby ground estimate -1.81 m
+QC053,L4,s02f46,6831,Pedestrian,40.54,cho_phan_xu,,,,no,cam09 overlay; 21 returns; box bottom -1.06 m; too few near-box ground returns
+QC054,L4,s02f46,6838,Car,21.56,dung,,,,no,cam03 overlay; 315 returns; box bottom -1.88 m; nearby ground estimate -1.85 m
+QC055,L4,s03f40,6698,Car,16.09,dung,,,,no,cam09 overlay; 595 returns; box bottom -1.81 m; nearby ground estimate -1.83 m
+QC056,L4,s03f46,6744,Cyclist,11.86,dung,,,,no,cam09 overlay; 288 returns; box bottom -1.73 m; nearby ground estimate -1.74 m
+QC057,L4,s04f51,6836,Cyclist,26.53,dung,,,,no,cam03 overlay; 80 returns; box bottom -1.83 m; nearby ground estimate -1.84 m
+QC058,L4,s05f48,6794,Car,9.09,dung,,,,no,cam06 overlay; 1529 returns; box bottom -1.89 m; nearby ground estimate -1.95 m
+QC059,L4,s05f48,6795,Car,29.72,dung,,,,no,cam01 overlay; 180 returns; box bottom -2.29 m; nearby ground estimate -2.30 m
+QC060,L4,s05f48,6835,Car,4.52,cho_phan_xu,,,,no,cam08 overlay; 9940 returns; box bottom -1.81 m; nearby ground estimate -1.75 m; size flag; confirm extent in CVAT
