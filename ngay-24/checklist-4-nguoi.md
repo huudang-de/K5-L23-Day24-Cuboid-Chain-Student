@@ -109,7 +109,7 @@
 
 ## 6. Chặng T9 · Trình bày, Exit Ticket & Nộp bài (17:35–18:00)
 
-- [ ] **`Tuan-Bachuv` & cả nhóm:** Hoàn thiện `ket-qua/present.pdf` đủ **5 slide** (chỉ dùng bảng, biểu đồ, sơ đồ; **không** chèn ảnh camera, ảnh CVAT, ảnh BEV; mọi kết luận phải có số).
+- [ ] **`Tuan-Bach` & cả nhóm:** Hoàn thiện `ket-qua/present.pdf` đủ **5 slide** (chỉ dùng bảng, biểu đồ, sơ đồ; **không** chèn ảnh camera, ảnh CVAT, ảnh BEV; mọi kết luận phải có số).
 - [ ] **Từng thành viên (`huudang-de`, `hungvu208`, `hungnv0903`, `Tuan-Bachuv`):** Mở `docs/lab-day24.html#exit` làm bài **Exit ticket** cá nhân (3 câu).
 - [ ] **`hungvu208`:** Soát toàn bộ hồ sơ nộp:
   ```sh
