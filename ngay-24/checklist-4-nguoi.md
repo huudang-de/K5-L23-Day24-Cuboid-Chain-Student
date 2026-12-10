@@ -5,7 +5,7 @@
   - `huudang-de` (M1 · phần việc `L1`)
   - `hungvu208` (M2 · phần việc `L2`)
   - `hungnv0903` (M3 · phần việc `L3`)
-  - `Tuan-Bachuv` (M4 · phần việc `L4`)
+  - `Tuan-Bach` (M4 · phần việc `L4`)
 - **Tổng số frame:** 24 frame (6 frame × 4 phần việc `L1`–`L4`)
 
 ---
@@ -22,7 +22,7 @@
   - [ ] **`huudang-de` — Guideline & mã lỗi:** Soạn `guideline_v0.md`, `cr_form.csv`, `guideline_v1.md`, kiểm tính nhất quán mã lỗi.
   - [ ] **`hungvu208` — Gom audit & snapshot:** Theo dõi đủ `snapshots/` qua từng lượt, gom `audit_log_r1.csv`, `audit_log_r2.csv`, chạy `labkit`.
   - [ ] **`hungnv0903` — Sprint script:** Phụ trách `ket-qua/checks.py` (≥ 6 luật), chạy `script_eval.py`, `bev_viz.py`, `audit_report.py`, viết `script_report.md`.
-  - [ ] **`Tuan-Bachuv` — Nghiệm thu QC 5 & Gold:** Tổ chức lấy mẫu QC 5, gom `qc5.csv`, `qc5-frames.csv`, chốt `decision.md`/`qc5.pdf`, ghi `gold_report.md` và ghép `present.pdf`.
+  - [ ] **`Tuan-Bach` — Nghiệm thu QC 5 & Gold:** Tổ chức lấy mẫu QC 5, gom `qc5.csv`, `qc5-frames.csv`, chốt `decision.md`/`qc5.pdf`, ghi `gold_report.md` và ghép `present.pdf`.
 
 ---
 
@@ -34,7 +34,7 @@
   ```
 - [ ] **`hungvu208`:** Ghi SHA256 danh sách frame (in ở terminal), mã nhóm `DTH`, SEED vào `ket-qua/session.md`.
 - [ ] **`huudang-de`:** Viết `ket-qua/guideline_v0.md` (tối đa 1 trang, có ít nhất 5 Rule ID đo được).
-- [ ] **Từng tác giả (`huudang-de` làm `L1`, `hungvu208` làm `L2`, `hungnv0903` làm `L3`, `Tuan-Bachuv` làm `L4`):**
+- [ ] **Từng tác giả (`huudang-de` làm `L1`, `hungvu208` làm `L2`, `hungnv0903` làm `L3`, `Tuan-Bach` làm `L4`):**
   - [ ] Tạo/mở task CVAT 3D trên máy mình với đúng 6 frame được giao, kiểm ảnh camera.
   - [ ] Chạy PointPillars ở repo Day 14, chuyển CSV và đẩy pre-label vào task trống (`prelabel.py to-csv` → `prelabel.py push`).
   - [ ] Xuất snapshot gốc: `ket-qua/snapshots/r0_L1.csv` … `r0_L4.csv`.
@@ -48,9 +48,9 @@
 | Phần việc | Tác giả (T) | K1 vòng 1 | K2 vòng 1 | Snapshot cần có |
 | :--- | :--- | :--- | :--- | :--- |
 | **L1** | `huudang-de` | `hungvu208` | `hungnv0903` | `r1_L1_T.csv`, `r1_L1_K1.csv`, `r1_L1_K2.csv` |
-| **L2** | `hungvu208` | `hungnv0903` | `Tuan-Bachuv` | `r1_L2_T.csv`, `r1_L2_K1.csv`, `r1_L2_K2.csv` |
-| **L3** | `hungnv0903` | `Tuan-Bachuv` | `huudang-de` | `r1_L3_T.csv`, `r1_L3_K1.csv`, `r1_L3_K2.csv` |
-| **L4** | `Tuan-Bachuv` | `huudang-de` | `hungvu208` | `r1_L4_T.csv`, `r1_L4_K1.csv`, `r1_L4_K2.csv` |
+| **L2** | `hungvu208` | `hungnv0903` | `Tuan-Bach` | `r1_L2_T.csv`, `r1_L2_K1.csv`, `r1_L2_K2.csv` |
+| **L3** | `hungnv0903` | `Tuan-Bach` | `huudang-de` | `r1_L3_T.csv`, `r1_L3_K1.csv`, `r1_L3_K2.csv` |
+| **L4** | `Tuan-Bach` | `huudang-de` | `hungvu208` | `r1_L4_T.csv`, `r1_L4_K1.csv`, `r1_L4_K2.csv` |
 
 - [ ] **Cả nhóm:** Hoàn thành đủ 12 snapshot vòng 1 trong `ket-qua/snapshots/` và điền `ket-qua/audit_log_r1.csv` (≥ 90% dòng có mã lỗi, mức và bằng chứng).
 - [ ] **`hungvu208`:** Chạy kiểm tra mốc Vòng 1:
@@ -84,9 +84,9 @@
 | Phần việc | Tác giả (T) | K1 vòng 2 | K2 vòng 2 | Snapshot cần có |
 | :--- | :--- | :--- | :--- | :--- |
 | **L1** | `huudang-de` | `hungnv0903` | `hungvu208` | `r2_L1_T.csv`, `r2_L1_K1.csv`, `r2_L1_K2.csv` |
-| **L2** | `hungvu208` | `Tuan-Bachuv` | `hungnv0903` | `r2_L2_T.csv`, `r2_L2_K1.csv`, `r2_L2_K2.csv` |
-| **L3** | `hungnv0903` | `huudang-de` | `Tuan-Bachuv` | `r2_L3_T.csv`, `r2_L3_K1.csv`, `r2_L3_K2.csv` |
-| **L4** | `Tuan-Bachuv` | `hungvu208` | `huudang-de` | `r2_L4_T.csv`, `r2_L4_K1.csv`, `r2_L4_K2.csv` |
+| **L2** | `hungvu208` | `Tuan-Bach` | `hungnv0903` | `r2_L2_T.csv`, `r2_L2_K1.csv`, `r2_L2_K2.csv` |
+| **L3** | `hungnv0903` | `huudang-de` | `Tuan-Bach` | `r2_L3_T.csv`, `r2_L3_K1.csv`, `r2_L3_K2.csv` |
+| **L4** | `Tuan-Bach` | `hungvu208` | `huudang-de` | `r2_L4_T.csv`, `r2_L4_K1.csv`, `r2_L4_K2.csv` |
 
 - [ ] **Cả nhóm:** Trước khi chuyền máy ở mỗi lượt, chạy cổng QC `python ket-qua/checks.py ...` trên bản vừa lưu; ghi nhận số cờ, cờ đã xử lý và lý do giữ lại.
 - [ ] **Cả nhóm:** Hoàn thành đủ 12 snapshot vòng 2 và `ket-qua/audit_log_r2.csv`.
@@ -96,14 +96,14 @@
 
 ## 5. Chặng T7–T8 · Nghiệm thu QC 5 & Đối chiếu Gold (17:10–17:35)
 
-- [ ] **`hungvu208` & `Tuan-Bachuv`:** Khóa bộ snapshot v1 (`r2_L1_K2.csv` … `r2_L4_K2.csv`), `schedule_r2.csv` và `guideline_v1.md`.
-- [ ] **`Tuan-Bachuv` & cả nhóm:** Lấy mẫu **ít nhất 60 cuboid** trong 50 m của cả nhóm (đủ hạn ngạch `L1`–`L4`) vào `ket-qua/qc5.csv` và quét frame tìm vật thiếu hộp vào `ket-qua/qc5-frames.csv`.
-- [ ] **`Tuan-Bachuv`:** Mở `docs/qc5.html` nhập số liệu, chốt quyết định (**Release / Hold / Rework**) và lưu `ket-qua/decision.md` (hoặc `ket-qua/qc5.pdf`).
+- [ ] **`hungvu208` & `Tuan-Bach`:** Khóa bộ snapshot v1 (`r2_L1_K2.csv` … `r2_L4_K2.csv`), `schedule_r2.csv` và `guideline_v1.md`.
+- [ ] **`Tuan-Bach` & cả nhóm:** Lấy mẫu **ít nhất 60 cuboid** trong 50 m của cả nhóm (đủ hạn ngạch `L1`–`L4`) vào `ket-qua/qc5.csv` và quét frame tìm vật thiếu hộp vào `ket-qua/qc5-frames.csv`.
+- [ ] **`Tuan-Bach`:** Mở `docs/qc5.html` nhập số liệu, chốt quyết định (**Release / Hold / Rework**) và lưu `ket-qua/decision.md` (hoặc `ket-qua/qc5.pdf`).
 - [ ] **`hungvu208`:** Chạy kiểm tra mốc QC:
   ```sh
   python -m labkit --checkpoint qc
   ```
-- [ ] **`Tuan-Bachuv`:** Khi Coach mở Gold, ghi số liệu đối chiếu vào `ket-qua/gold_report.md` (không lưu file Gold vào repo).
+- [ ] **`Tuan-Bach`:** Khi Coach mở Gold, ghi số liệu đối chiếu vào `ket-qua/gold_report.md` (không lưu file Gold vào repo).
 
 ---
 
