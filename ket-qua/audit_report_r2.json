@@ -1,0 +1,36 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "Tuan-Bach",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Tuan-Bach",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Tuan-Bach",
+      "ma_loi": "E6",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "hungvu208",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "huudang-de",
+      "ma_loi": "E1",
+      "so_loi": 1
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "hungvu208",
+      "ma_loi": "E5",
+      "so_loi": 1
+    }
+  ]
+}
