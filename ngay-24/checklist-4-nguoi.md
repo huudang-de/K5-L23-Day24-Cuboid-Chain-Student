@@ -12,7 +12,7 @@
 
 ## 0. Chuẩn bị trước khi bắt đầu (14:00)
 
-- [ ] **GitHub & Repo (`huudang-de`):** Đổi tên fork Public thành `K5-L2B-DAY24-DTH-CuboidChain`, mời `hungvu208`, `hungnv0903`, `Tuan-Bachuv` làm collaborator. Cả 4 người clone về máy.
+- [ ] **GitHub & Repo (`huudang-de`):** Đổi tên fork Public thành `K5-L2B-DAY24-DTH-CuboidChain`, mời `hungvu208`, `hungnv0903`, `Tuan-Bach` làm collaborator. Cả 4 người clone về máy.
 - [ ] **TEAM.md (`huudang-de`):** Đã điền sẵn trong `TEAM.md` (nhớ chép sang `ket-qua/TEAM.md` trước khi nộp).
 - [ ] **Môi trường CVAT local (cả 4 người):** Bật CVAT (`http://localhost:8080`), kiểm tra `/api/server/about`, cài `cvat-sdk` khớp 2 số đầu và chạy kiểm tra:
   ```sh
