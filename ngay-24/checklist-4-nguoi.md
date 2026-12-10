@@ -30,7 +30,7 @@
 
 - [ ] **`hungvu208` (chạy lệnh chia lượt):** Lưu 24 mã frame Coach cấp vào `local/frames.txt`, tạo lịch vòng 1:
   ```sh
-  python scripts/session.py local/frames.txt huudang-de hungvu208 hungnv0903 Tuan-Bachuv --out ket-qua/schedule.csv
+  python scripts/session.py local/frames.txt huudang-de hungvu208 hungnv0903 Tuan-Bach --out ket-qua/schedule.csv
   ```
 - [ ] **`hungvu208`:** Ghi SHA256 danh sách frame (in ở terminal), mã nhóm `DTH`, SEED vào `ket-qua/session.md`.
 - [ ] **`huudang-de`:** Viết `ket-qua/guideline_v0.md` (tối đa 1 trang, có ít nhất 5 Rule ID đo được).
