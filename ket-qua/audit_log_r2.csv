@@ -29,3 +29,4 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 
 2,L3,s03f24,3707,Car,hungnv0903,huudang-de,2,E1,nang,co,tac_gia,Day hop -1.88m lun duoi mat duong -1.15m (diem xe tu -0.93m); da nang z +0.73m khop nen,co
 2,L3,s01f36,3736,Truck,hungnv0903,huudang-de,2,E1,nhe,khong,khong_loi,Co nham R_DAY: diem xe tai xuong toi -1.36m khop day hop -1.36m (gz=-0.97m bi lech do via he); giu nguyen,co
+2,L3,s01f36,3736,Truck,hungnv0903,Tuan-Bach,3,E1,nhe,khong,khong_loi,K2 offline recheck. R_DAY estimated -0.97 m; box bottom and the lowest supported truck return both round to -1.36 m (293 in-box returns). Retained.,co
